@@ -9,7 +9,7 @@
     <meta property="og:title" content="OpenCola Privacy Policy" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://opencola.io/privacy/" />
-    <meta name="description" content="How the OpenCola apps handle your data.">
+    <meta name="description" content="How OpenCola handles your data across its apps, relay and website.">
 </head>
 
 <body>
@@ -20,14 +20,16 @@
         <p><i>Effective December 5, 2026</i></p>
 
         <p>
-            This policy explains what data the OpenCola apps for iOS, Android and desktop handle, where it goes,
-            and who can see it. It also covers the OpenCola relay service and this website.
+            This policy covers OpenCola, the organization, and everything it offers: the OpenCola apps for
+            macOS, Windows, Linux, iOS and Android, the web apps they include (such as Social, Chat and the
+            assistant), the OpenCola browser extension, the relay service OpenCola operates, and this website.
+            It explains what data each one handles, where that data goes, and who can see it.
         </p>
 
         <h2>The short version</h2>
         <ul>
             <li>There is no OpenCola account. You do not give us your name, email address or phone number to use
-                the apps.</li>
+                OpenCola.</li>
             <li>Your posts, messages, files and contacts are stored on your own devices. They are shared only with
                 your other devices and with the people you choose to connect with.</li>
             <li>Content that passes through our relay is end-to-end encrypted. We cannot read it.</li>
@@ -43,19 +45,36 @@
 
         <h2>Data on your device</h2>
         <p>
-            OpenCola works peer to peer. The app runs a small server on your device that stores your data
-            there. This includes your personas (the identities you create, each with a name, an optional
-            picture and a cryptographic key), your posts, comments, messages, files, contacts and settings.
+            OpenCola works peer to peer. On every platform, the app runs a small server on your own phone or
+            computer, and the OpenCola web apps you use in the app or in your browser are served by that
+            server, not by us. Your data is stored there. This includes your personas (the identities you
+            create, each with a name, an optional picture and a cryptographic key), your posts, comments,
+            messages, files, contacts and settings.
         </p>
         <p>
-            The app keeps a diagnostic log on the device for up to 7 days. This log never leaves the
-            device automatically.
+            The app keeps diagnostic logs on your device. On phones they are kept for up to 7 days. On desktop
+            computers, OpenCola also writes a daily log file in its data folder, which stays until you delete
+            it. Logs never leave your device automatically.
         </p>
         <p>
-            The app does not add its own encryption to data stored on the device. It relies on the storage
-            encryption of your phone or computer, so protect your device with a passcode. On Android, OpenCola
-            data is excluded from device backups. On iOS, OpenCola data can be included in your iCloud or
-            computer backups, under Apple's terms for those backups.
+            The app does not add its own encryption to data stored on your device. It relies on the storage
+            encryption of your phone or computer, so protect your device with a passcode or password. On
+            Android, OpenCola data is excluded from device backups. On iOS, OpenCola data can be included in
+            your iCloud or computer backups, under Apple's terms for those backups. On desktop computers,
+            OpenCola data is stored in your user folder and is included in whatever backups you make of it.
+        </p>
+        <p>
+            The app has a debug mode for troubleshooting. While it is on, the app asks for no password and
+            other devices on the same network can reach it. Leave it off unless you are troubleshooting on a
+            network you trust.
+        </p>
+
+        <h2>The browser extension</h2>
+        <p>
+            The OpenCola browser extension lets you save and share the page you are viewing. It reads a page
+            only when you use it. To save a complete copy, it downloads that page's images, styles and fonts
+            from the websites that host them. It sends what you save only to the OpenCola app on your own
+            computer, and sends nothing to OpenCola.
         </p>
 
         <h2>Data you share with other people</h2>
@@ -118,6 +137,7 @@
         <p>The apps contain no advertising, analytics or crash-reporting tools.</p>
 
         <h2>Device permissions</h2>
+        <p>On phones, the apps ask for these permissions, and use each one only for the purpose shown:</p>
         <ul>
             <li><b>Camera:</b> to scan QR codes when you connect devices or people, and to take photos and
                 videos you attach.</li>
@@ -131,8 +151,9 @@
         <ul>
             <li><b>In the app:</b> deleting a persona removes it and its data from your devices, and tells
                 your connected devices to remove what they synced from it.</li>
-            <li><b>Uninstalling:</b> removes the app's data from that device, except copies in your own
-                backups.</li>
+            <li><b>Uninstalling:</b> on a phone, removes the app's data from that device, except copies in
+                your own backups. On a desktop computer, uninstalling leaves your data in place (the <code>opencola</code> folder in your
+                home folder), so delete that folder yourself if you want the data gone.</li>
             <li><b>On the relay:</b> undelivered content is deleted within 7 days, and logs within 30 days.
                 To have us remove a push token or directory entry sooner, email
                 <a href="mailto:privacy@opencola.io">privacy@opencola.io</a> with the persona's identifier,
